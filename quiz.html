@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Field Quiz — Birds of Telangana</title>
+    <meta name="description" content="Practice identifying Telangana birds using specimen plates, Telugu names, calls, and habitat clues. Created by CMR School, Kundapally and Powered by Oroindia.com." />
+    <meta property="og:title" content="Field Quiz — Birds of Telangana" />
+    <meta property="og:description" content="Interactive bird identification quiz for Telangana habitats." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="index.html">Birds of Telangana</a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="species.html">Species</a>
+          <a class="nav-link" href="quiz.html" aria-current="page">Quiz</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary btn-compact" href="species.html">View Species</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <div class="mobile-nav-list">
+          <a class="mobile-nav-link" href="index.html">Home</a>
+          <a class="mobile-nav-link" href="species.html">Species</a>
+          <a class="mobile-nav-link" href="quiz.html" aria-current="page">Quiz</a>
+          <a class="mobile-nav-link" href="about.html">About</a>
+        </div>
+        <a class="btn btn-primary mobile-nav-cta" href="species.html">View Species</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-mast" aria-labelledby="quiz-heading">
+        <div class="container">
+          <p class="eyebrow">Practice &amp; Self-Check</p>
+          <h1 id="quiz-heading" class="page-title">Field Identification Quiz</h1>
+          <p class="page-lead">
+            Recognise birds of Telangana by their plates, Telugu names, and vocal clues. Your highest score stays saved privately in this browser.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Interactive quiz">
+        <div class="container quiz-shell">
+          <div class="quiz-card" id="quiz-card-root"></div>
+
+          <aside class="quiz-aside" aria-label="Session score and tips">
+            <div class="aside-stat">
+              <p class="aside-label">Best recorded score</p>
+              <p class="aside-value tabular" id="quiz-best-score">Not yet played</p>
+            </div>
+            <div class="aside-stat">
+              <p class="aside-label">Current round</p>
+              <p class="aside-value tabular" id="quiz-live-score">0 / 6</p>
+            </div>
+            <div class="aside-stat">
+              <p class="aside-label">Active streak</p>
+              <p class="aside-value tabular" id="quiz-live-streak">0</p>
+            </div>
+            <div>
+              <p class="aside-label" style="font-weight:600;color:var(--ink);margin-bottom:0.45rem;">Field spotting habits</p>
+              <ul class="aside-tips">
+                <li>Check the silhouette and bill shape before counting colours.</li>
+                <li>Notice where the bird perches: wires, muddy bunds, or tree bark.</li>
+                <li>Listen for repeating phrases—coppersmiths and pittas call long before appearing.</li>
+                <li>Use <strong>Show field clue</strong> anytime to inspect key marks.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-credits-band">
+        <div class="container footer-credits-grid" aria-label="Equal project attribution">
+          <div class="footer-credit-block">CMR School, Kundapally</div>
+          <span class="footer-credit-rule" aria-hidden="true"></span>
+          <div class="footer-credit-block"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Birds of Telangana · Student Field Guide</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="species.html">Species</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Species Plates — Birds of Telangana</title>
+    <meta name="description" content="Filter twelve Telangana bird plates by habitat, search English or Telugu names, inspect field marks, and track sightings locally. CMR School, Kundapally and Powered by Oroindia.com." />
+    <meta property="og:title" content="Species Plates — Birds of Telangana" />
+    <meta property="og:description" content="Interactive habitat catalogue and personal sighting notebook for the Birds of Telangana field guide." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="index.html">Birds of Telangana</a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="species.html" aria-current="page">Species</a>
+          <a class="nav-link" href="quiz.html">Quiz</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary btn-compact" href="quiz.html">Start Quiz</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <div class="mobile-nav-list">
+          <a class="mobile-nav-link" href="index.html">Home</a>
+          <a class="mobile-nav-link" href="species.html" aria-current="page">Species</a>
+          <a class="mobile-nav-link" href="quiz.html">Quiz</a>
+          <a class="mobile-nav-link" href="about.html">About</a>
+        </div>
+        <a class="btn btn-primary mobile-nav-cta" href="quiz.html">Start Quiz</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Ruled Page Masthead -->
+      <section class="page-mast" aria-labelledby="species-heading">
+        <div class="container mast-split">
+          <div>
+            <p class="eyebrow">Specimen Catalogue · Plates 01–12</p>
+            <h1 id="species-heading" class="page-title">Species Plates</h1>
+            <p class="page-lead">
+              Filter by Telangana habitat, search English, scientific, or Telugu names, and click any plate to read field marks, seasonal presence, and local notes.
+            </p>
+          </div>
+          <div class="notebook-summary">
+            <div class="notebook-count tabular">
+              Sighting notebook: <strong id="notebook-observed-count">0 of 12</strong> observed
+            </div>
+            <button type="button" class="btn btn-secondary btn-compact" id="export-notes-btn">
+              Export notebook (.txt)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Habitat Filters & Toolbar -->
+      <section class="filter-band" aria-label="Filter species plates">
+        <div class="container filter-layout">
+          <div class="habitat-tabs" role="group" aria-label="Filter by habitat">
+            <button type="button" class="filter-tab" data-habitat-filter="all" aria-pressed="true">
+              All Habitats <span class="filter-tab-count tabular">(12)</span>
+            </button>
+            <button type="button" class="filter-tab" data-habitat-filter="wetlands" aria-pressed="false">
+              Wetlands <span class="filter-tab-count tabular">(3)</span>
+            </button>
+            <button type="button" class="filter-tab" data-habitat-filter="forest" aria-pressed="false">
+              Forest <span class="filter-tab-count tabular">(3)</span>
+            </button>
+            <button type="button" class="filter-tab" data-habitat-filter="scrub" aria-pressed="false">
+              Scrub &amp; Grassland <span class="filter-tab-count tabular">(3)</span>
+            </button>
+            <button type="button" class="filter-tab" data-habitat-filter="urban" aria-pressed="false">
+              Urban &amp; Gardens <span class="filter-tab-count tabular">(3)</span>
+            </button>
+          </div>
+
+          <div class="filter-controls">
+            <div class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+              </svg>
+              <label class="sr-only" for="species-search">Search birds</label>
+              <input
+                type="search"
+                id="species-search"
+                class="search-input"
+                placeholder="Search name, Telugu name, scientific name, or site…"
+              />
+            </div>
+
+            <label class="sr-only" for="species-sort">Sort species plates</label>
+            <select id="species-sort" class="sort-select">
+              <option value="plate">Sort: Plate Order</option>
+              <option value="name">Sort: Name (A–Z)</option>
+              <option value="size-asc">Sort: Smallest First</option>
+              <option value="size-desc">Sort: Largest First</option>
+            </select>
+
+            <button type="button" class="btn btn-secondary" id="observed-filter-btn" aria-pressed="false">
+              Observed only
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Plates Grid -->
+      <section class="section" aria-label="Species specimen cards">
+        <div class="container">
+          <div class="results-bar">
+            <span id="results-summary" aria-live="polite">Showing 12 of 12 plates</span>
+            <button type="button" class="btn btn-quiet btn-compact" id="reset-filters-btn">Reset filters</button>
+          </div>
+
+          <div class="species-grid" id="species-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-credits-band">
+        <div class="container footer-credits-grid" aria-label="Equal project attribution">
+          <div class="footer-credit-block">CMR School, Kundapally</div>
+          <span class="footer-credit-rule" aria-hidden="true"></span>
+          <div class="footer-credit-block"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Birds of Telangana · Student Field Guide</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="species.html">Species</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

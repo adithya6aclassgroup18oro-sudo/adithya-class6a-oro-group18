@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birds of Telangana — Field Guide</title>
+    <meta name="description" content="A hand-crafted field guide to the birds of Telangana featuring habitat filters, specimen plates, an identification quiz, and a personal sighting notebook. Created by CMR School, Kundapally and Powered by Oroindia.com." />
+    <meta property="og:title" content="Birds of Telangana — Field Guide" />
+    <meta property="og:description" content="A hand-crafted field guide to the birds of Telangana featuring habitat filters, specimen plates, an identification quiz, and a personal sighting notebook." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="index.html">Birds of Telangana</a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="species.html">Species</a>
+          <a class="nav-link" href="quiz.html">Quiz</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary btn-compact" href="quiz.html">Start Quiz</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <div class="mobile-nav-list">
+          <a class="mobile-nav-link" href="index.html" aria-current="page">Home</a>
+          <a class="mobile-nav-link" href="species.html">Species</a>
+          <a class="mobile-nav-link" href="quiz.html">Quiz</a>
+          <a class="mobile-nav-link" href="about.html">About</a>
+        </div>
+        <a class="btn btn-primary mobile-nav-cta" href="quiz.html">Start Quiz</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Frontispiece Hero -->
+      <section class="hero-frontispiece" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Deccan Plateau Field Guide</p>
+            <h1 id="hero-heading" class="hero-title">Birds of Telangana</h1>
+            <p class="hero-subtitle">
+              An illustrated student field guide covering the state’s historic lakes, granite scrublands, dry deciduous woods, and neighbourhood gardens—with Telugu names, seasonal presence charts, and a personal sighting notebook.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="species.html">Browse Species Plates</a>
+              <a class="text-link" href="quiz.html">Take field quiz <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="hero-credits" aria-label="Project credits">
+              <div class="credit-equal-item">CMR School, Kundapally</div>
+              <span class="credit-equal-divider" aria-hidden="true"></span>
+              <div class="credit-equal-item"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></div>
+            </div>
+          </div>
+
+          <figure class="hero-media" style="margin:0;">
+            <img
+              src="images/indian-roller.jpg"
+              alt="Indian Roller, the State Bird of Telangana, perched on a dry acacia branch at sunrise"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            />
+            <div class="hero-media-scrim" aria-hidden="true"></div>
+            <figcaption class="hero-caption">
+              <div>
+                <p class="hero-caption-title">Plate 01 · Indian Roller (<span class="binomial">Coracias benghalensis</span>)</p>
+                <p class="hero-caption-sub">Pala Pitta · State Bird of Telangana</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-secondary btn-compact"
+                data-open-plate="indian-roller"
+                style="background:rgba(255,255,255,0.92);border-color:rgba(255,255,255,0.6);"
+              >
+                Inspect plate
+              </button>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Quick Field Index Bar -->
+      <section class="index-strip" aria-label="Guide summary">
+        <div class="container index-strip-grid">
+          <div class="index-metric">
+            <span class="index-value tabular">12</span>
+            <span class="index-label">Illustrated specimen plates</span>
+          </div>
+          <div class="index-metric">
+            <span class="index-value tabular">4</span>
+            <span class="index-label">Telangana habitat zones</span>
+          </div>
+          <div class="index-metric">
+            <span class="index-value tabular">6 + 6</span>
+            <span class="index-label">Field photos &amp; ink plates</span>
+          </div>
+          <div class="index-metric">
+            <a href="species.html" style="display:flex;flex-direction:column;gap:0.2rem;">
+              <span class="index-value tabular" id="home-observed-count" style="color:var(--olive)">0 / 12</span>
+              <span class="index-label">Your observed checklist &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- State Bird Feature Monograph -->
+      <section class="section" aria-labelledby="state-bird-heading">
+        <div class="container state-bird-band">
+          <figure class="feature-plate-card" style="margin:0;">
+            <div class="plate-frame">
+              <span class="plate-tick plate-tick--tl" aria-hidden="true"></span>
+              <span class="plate-tick plate-tick--br" aria-hidden="true"></span>
+              <img
+                src="images/indian-roller.jpg"
+                alt="Close-up profile of an Indian Roller perched in morning mist"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="feature-plate-foot">
+              <span>Fig. 1 — <span class="binomial">Coracias benghalensis</span> at rest on acacia perch</span>
+              <span class="tabular">30–34 cm</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <p class="eyebrow">Featured State Bird</p>
+            <h2 id="state-bird-heading" class="section-title">The Pala Pitta of Open Country</h2>
+            <p class="section-lead">
+              A quiet brown silhouette while perched on roadside wires, the Indian Roller reveals luminous turquoise and deep cobalt wings the moment it drops for a grasshopper or tumbles through a sunlit courtship roll.
+            </p>
+
+            <dl class="fact-rows">
+              <div class="fact-row">
+                <dt>Telugu name</dt>
+                <dd>Pala Pitta (పాలపిట్ట)</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Primary habitat</dt>
+                <dd>Farmland edges, granite scrubland, village bunds</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Status</dt>
+                <dd><span class="status-label status-resident">Resident year-round</span> · Least Concern</dd>
+              </div>
+            </dl>
+
+            <div style="margin-bottom:1.5rem;">
+              <p style="margin:0 0 0.35rem;font-size:0.8rem;font-weight:600;color:var(--ink-muted);">Annual sighting calendar</p>
+              <div id="state-bird-season"></div>
+            </div>
+
+            <button type="button" class="btn btn-primary" data-open-plate="indian-roller">Open full specimen plate</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four Telangana Habitats -->
+      <section class="section section-ruled" aria-labelledby="habitats-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Browse by Landscape</p>
+              <h2 id="habitats-heading" class="section-title">Four Telangana Habitats</h2>
+              <p class="section-lead">Select a habitat below to jump straight into filtered specimen plates for that ecosystem.</p>
+            </div>
+            <a class="text-link" href="species.html">View all 12 plates <span aria-hidden="true">&rarr;</span></a>
+          </div>
+
+          <div class="habitat-grid">
+            <a class="habitat-card" href="species.html?habitat=wetlands">
+              <div class="habitat-emblem" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                  <path d="M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                  <path d="M3 18c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"></path>
+                  <path d="M12 11V4m-3 4l3-4 3 4" opacity="0.7"></path>
+                </svg>
+              </div>
+              <h3>Wetlands</h3>
+              <p>Historic cheruvus, reedbeds, and reservoirs hosting Painted Storks, pelicans, and kingfishers.</p>
+              <span class="habitat-card-foot"><span>3 plates</span><span aria-hidden="true">&rarr;</span></span>
+            </a>
+
+            <a class="habitat-card" href="species.html?habitat=forest">
+              <div class="habitat-emblem" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l-5 7h3l-4 6h12l-4-6h3l-5-7z"></path>
+                  <line x1="12" y1="16" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Forest</h3>
+              <p>Dry deciduous teak and shady hillside groves sheltering Indian Pittas, drongos, and flycatchers.</p>
+              <span class="habitat-card-foot"><span>3 plates</span><span aria-hidden="true">&rarr;</span></span>
+            </a>
+
+            <a class="habitat-card" href="species.html?habitat=scrub">
+              <div class="habitat-emblem" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 18l4-6 4 3 3-5 5 8H4z"></path>
+                  <circle cx="17" cy="6" r="2"></circle>
+                </svg>
+              </div>
+              <h3>Scrub &amp; Grassland</h3>
+              <p>Weathered Deccan boulders, acacia edges, and open fields alive with peafowl, rollers, and lapwings.</p>
+              <span class="habitat-card-foot"><span>3 plates</span><span aria-hidden="true">&rarr;</span></span>
+            </a>
+
+            <a class="habitat-card" href="species.html?habitat=urban">
+              <div class="habitat-emblem" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 11l8-6 8 6v9H4v-9z"></path>
+                  <path d="M10 20v-5h4v5"></path>
+                </svg>
+              </div>
+              <h3>Urban &amp; Gardens</h3>
+              <p>Schoolyards, avenue banyans, and flowering hedges frequented by sunbirds, bulbuls, and barbets.</p>
+              <span class="habitat-card-foot"><span>3 plates</span><span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Plates Preview -->
+      <section class="section section-ruled" aria-labelledby="featured-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Selected Plates</p>
+              <h2 id="featured-heading" class="section-title">From Our Wetland &amp; Woodland Archive</h2>
+              <p class="section-lead">Open any plate to read field marks, listen cues, and tick sightings into your local notebook.</p>
+            </div>
+            <a class="btn btn-secondary" href="species.html">Explore full catalogue</a>
+          </div>
+
+          <div class="preview-grid" id="home-featured-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-credits-band">
+        <div class="container footer-credits-grid" aria-label="Equal project attribution">
+          <div class="footer-credit-block">CMR School, Kundapally</div>
+          <span class="footer-credit-rule" aria-hidden="true"></span>
+          <div class="footer-credit-block"><a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a></div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Birds of Telangana · Student Field Guide</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="species.html">Species</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
